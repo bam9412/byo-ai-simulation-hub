@@ -4,6 +4,19 @@
 
 A self-hosted 3D hub you can explore with or without an AI model. Walk a desert canyon outpost and an orbital station, drive the rover, meet an original crew of nine, and use built-in Hub Tools. It works fully offline out of the box. Connect your own AI later if you want live chat.
 
+## Try It Live (Phone or Desktop — No Computer Needed)
+
+**Live demo: https://byo-ai-simulation-hub.vercel.app**
+
+Open that link in any browser, including a phone with no computer. It starts in **Offline / No-AI Mode**: no account, no API key, no login, and nothing to install.
+
+Add it to your home screen so it opens like an app:
+
+- **Android (Chrome or Brave):** open the link, tap the **⋮** menu, then tap **Add to Home screen** (in Brave it may say **Install app** or **Add to Home screen**), then confirm.
+- **iPhone (Safari):** open the link in Safari, tap the **Share** button (the square with an arrow), scroll down and tap **Add to Home Screen**, then tap **Add**.
+
+The live demo runs on Vercel's free hosting, so saved server-side board data is not kept between visits. Hub Tools (notes, checklist, timer, links, AI settings) are saved in your own browser.
+
 ## Features
 
 - **Offline / No-AI Mode by default.** No account, no API key, no login, and no PIN. The crew patrols, reacts, and answers with original pre-written banter.
@@ -51,6 +64,27 @@ docker compose up -d --build
 ```
 
 Then open http://localhost:43217. Data is kept in the `hub-data` volume. Set `PORT=8080` in `.env` to publish a different host port.
+
+## Self-Host on an Android Phone (Termux)
+
+You can run your own copy on an Android phone with [Termux](https://termux.dev/) (install Termux from F-Droid or GitHub, not the outdated Play Store build).
+
+```bash
+pkg install nodejs git
+git clone https://github.com/bam9412/byo-ai-simulation-hub.git
+cd byo-ai-simulation-hub
+npm install
+npm run build
+npm start
+```
+
+Then open http://localhost:43117 in the phone's browser. (`npm start` serves on port 43117.) Keep the Termux session open while you use the hub.
+
+## Deploy Your Own on Vercel
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/bam9412/byo-ai-simulation-hub)
+
+Or open https://vercel.com/new/clone?repository-url=https://github.com/bam9412/byo-ai-simulation-hub and follow the prompts. The free Hobby plan is enough.
 
 ## Optional access lock
 
