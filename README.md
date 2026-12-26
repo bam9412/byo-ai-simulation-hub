@@ -1,0 +1,92 @@
+# BYO-AI Hub
+
+A self-hosted 3D hub you can explore with or without an AI model. Walk a desert canyon outpost and an orbital station, drive the rover, meet an original crew of nine, and use built-in Hub Tools. It works fully offline out of the box. Connect your own AI later if you want live chat.
+
+## Features
+
+- **Offline / No-AI Mode by default.** No account, no API key, no login, and no PIN. The crew patrols, reacts, and answers with original pre-written banter.
+- **3D Canyon and Orbital Station.** Walkable terrain, bases, a drivable rover, a hoverbike, weapons and pickups, and a walkable dropship on the station deck.
+- **2D Classic and Doom-style view.** Switch between the 3D hub and the 2D board at any time.
+- **Controls.** Keyboard and mouse, game controllers, and a mobile touch HUD that sizes itself for browser tabs and installed apps.
+- **Hub Tools** (saved in your browser, works offline):
+  - Quick notes / scratchpad
+  - Checklist / tasks
+  - Focus / countdown timer
+  - Quick links / bookmarks
+  - Crew banter and voice triggers
+  - Optional BYO-AI settings
+- **Optional bring-your-own AI.** Ollama, OpenAI, Google Gemini, Groq, or Anthropic. Off until you turn it on.
+- **Voice.** Pre-rendered clips play when present under `public/voices/`. Otherwise lines are spoken with the browser's Web Speech voice, and captions always show.
+- **The crew.** Commander Vance, Tech Mira, Scout Jax, Engineer Kael, Medic Nova, Pilot Orin, Quartermaster Rhee, AI Core Echo, and Analyst Sol.
+
+## Quick start
+
+Requirements: Node.js 22 or newer (Node 24 recommended).
+
+```bash
+./start.sh
+```
+
+Then open http://localhost:43217
+
+Or with npm:
+
+```bash
+npm ci
+npm run build
+npm start
+```
+
+### Docker
+
+```bash
+docker compose up -d --build
+```
+
+Then open http://localhost:43217. Data is kept in the `hub-data` volume. Set `PORT=8080` in `.env` to publish a different host port.
+
+## Optional access lock
+
+The hub is open by default for local self-hosting. To require a private link, set both values in `.env`:
+
+```bash
+scripts/gen-secrets.sh
+```
+
+Copy `CONTROL_ACCESS_TOKEN` and `SESSION_SECRET` into `.env`, restart, and open `http://localhost:43217/<CONTROL_ACCESS_TOKEN>` once to set the session cookie.
+
+The hidden terminal / secret room stays disabled unless you configure its PIN hashes yourself. Do not expose it to the public internet.
+
+## Connect your own AI
+
+1. Open **Hub Tools** and choose the **AI** tab.
+2. Turn on **Enable live AI chat**.
+3. Pick a provider:
+   - **Ollama:** set the URL, for example `http://127.0.0.1:11434`, and a model name.
+   - **OpenAI, Gemini, Groq, Anthropic:** paste your API key and optionally a model name.
+4. Save. Talk to a crew member in crew-banter mode to chat live.
+
+Settings are stored only in your browser. The key is sent to your own hub server with each chat request so the server can call the provider, and it is not stored on the server. If the provider is unreachable, the crew falls back to offline banter.
+
+You can also set a server-wide default with `BYO_AI_PROVIDER`, `BYO_AI_MODEL`, `BYO_AI_API_KEY`, and `OLLAMA_URL`. See `.env.example`.
+
+## Voice clips
+
+This release ships without pre-rendered audio, so speech uses Web Speech. To add local clips later, render original lines with Kokoro (or another TTS) into `public/voices/<crew-slug>/<line-id>.mp3`, matching the ids in `lib/voice-catalog.json`. The hub picks clips up automatically.
+
+## Development
+
+```bash
+npm run dev
+npx tsc --noEmit
+npm test
+npm run build
+```
+
+## Documentation
+
+- [Beginner tutorial](docs/TUTORIAL.md)
+
+## License
+
+MIT. See [LICENSE](LICENSE). Canyon textures are CC0 from Poly Haven; see `public/canyon-assets/ATTRIBUTION.txt`.

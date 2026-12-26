@@ -1,0 +1,19 @@
+services:
+  byo-ai-hub:
+    build: .
+    container_name: byo-ai-hub
+    ports:
+      - "${PORT:-43217}:43217"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      HOST: 0.0.0.0
+      PORT: "43217"
+      DB_PATH: /data/outpost.db
+    volumes:
+      - hub-data:/data
+    restart: unless-stopped
+
+volumes:
+  hub-data:

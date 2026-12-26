@@ -1,0 +1,38 @@
+{
+  "name": "byo-ai-hub",
+  "license": "MIT",
+  "private": false,
+  "version": "1.0.0",
+  "description": "BYO-AI Hub: a self-hosted 3D outpost hub with an offline crew and optional bring-your-own AI.",
+  "scripts": {
+    "dev": "next dev -p 43117",
+    "build": "next build",
+    "start": "node server.mjs -p 43117",
+    "cleanup:videos": "tsx scripts/cleanup-videos.ts",
+    "test": "node --experimental-test-isolation=process --experimental-test-module-mocks --import tsx --test lib/task-clear.test.ts lib/rules.test.ts lib/patrol.test.ts lib/notify.test.ts lib/usagePing.test.ts lib/send-usage.test.ts lib/skirmish.test.ts lib/sol.test.ts lib/chat-input.test.ts lib/poll.test.ts lib/db.test.ts lib/video.test.ts app/api/admin/video/route.test.ts app/api/admin/chat/route.test.ts app/api/context-sync/route.test.ts app/api/video.test.ts lib/sync.test.ts lib/sync-two-instance.test.ts lib/canyonHub/canyonHub.test.ts lib/canyonHub/terrain.test.ts lib/canyonHub/mountainClimb.test.ts lib/canyonHub/presence.test.ts lib/canyonHub/coordMap.test.ts lib/canyonHub/remoteSmooth.test.ts lib/canyonHub/wander.test.ts lib/canyonHub/input.test.ts lib/canyonHub/cameraPresets.test.ts lib/canyonHub/voiceStore.test.ts lib/canyonHub/trooperModel.test.ts lib/canyonHub/shell.test.ts lib/canyonHub/workstationTextures.test.ts app/api/canyon/secret/shell/route.test.ts lib/canyonHub/meshCollider.test.ts lib/canyonHub/combatHealth.test.ts lib/canyonHub/weapons.test.ts lib/canyonHub/zoomBindings.test.ts lib/canyonHub/controlsBindings.test.ts lib/canyonHub/ghostVehicle.test.ts lib/canyonHub/vehicleCollision.test.ts lib/canyonHub/botObstacles.test.ts lib/canyonHub/renderBudget.test.ts lib/classicCanvas/overviewCamera.test.ts lib/classicCanvas/combat2d.test.ts lib/classicCanvas/topdown.test.ts lib/classicCanvas/ps5Controls.test.ts lib/classicCanvas/rover2d.test.ts lib/classicCanvas/ticker.test.ts lib/voiceBank.test.ts lib/voiceBank.bank.test.ts lib/talkFallback.weapons.test.ts lib/format.test.ts lib/auth-admin.test.ts lib/context-sync-payload.test.ts lib/canyonHub/bindingsLabels.test.ts lib/canyonHub/worldTheme.test.ts lib/hudLayout.test.ts",
+    "sync:push": "tsx scripts/sync-push.ts",
+    "sync:pull": "tsx scripts/sync-pull.ts"
+  },
+  "dependencies": {
+    "@xterm/addon-fit": "^0.11.0",
+    "@xterm/xterm": "^6.0.0",
+    "next": "16.4.6",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "three": "0.187.0",
+    "ws": "^8.23.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/three": "0.187.0",
+    "@types/ws": "^8.18.2",
+    "puppeteer-core": "^24.15.0",
+    "tsx": "^4.20.3",
+    "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

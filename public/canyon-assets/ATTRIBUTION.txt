@@ -1,0 +1,12 @@
+Canyon Hub 3D textures — public/canyon-assets/
+
+All textures in this folder are from Poly Haven (https://polyhaven.com) and are released
+under CC0 1.0 (public domain, https://polyhaven.com/license). Downloaded 2026-12-19 as
+1024x1024 (1K) JPG maps: diffuse (_diff), OpenGL normal (_nor_gl) and roughness (_rough).
+
+- sand_01               desert sand ground          https://polyhaven.com/a/sand_01
+- cliff_side            canyon cliff rock           https://polyhaven.com/a/cliff_side
+- concrete_wall_006     weathered bunker concrete   https://polyhaven.com/a/concrete_wall_006
+- painted_metal_shutter worn painted metal          https://polyhaven.com/a/painted_metal_shutter
+
+Thanks to Poly Haven and the artists who made these textures.

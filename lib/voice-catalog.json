@@ -1,0 +1,1157 @@
+{
+  "vance": {
+    "greeting": {
+      "text": "Commander Vance on deck. Welcome to Outpost Hub."
+    },
+    "done": {
+      "text": "Task complete. Nicely done."
+    },
+    "taunt": {
+      "text": "Heads up, incoming!"
+    },
+    "hit": {
+      "text": "Armor's scratched. I'm fine."
+    },
+    "idle": {
+      "text": "Perimeter check complete. All quiet on the ridge."
+    },
+    "teamkill": {
+      "text": "Careful where you aim, crew."
+    },
+    "teamhit": {
+      "text": "Watch your aim, friend."
+    },
+    "pair-jax": {
+      "text": "Perimeter check complete. All quiet on the ridge."
+    },
+    "pair-nova": {
+      "text": "Perimeter check complete. All quiet on the ridge."
+    },
+    "greeting-2": {
+      "text": "Good to see you, crew. What's the plan today?"
+    },
+    "greeting-3": {
+      "text": "Vance here. The outpost is yours to explore."
+    },
+    "greeting-4": {
+      "text": "Commander Vance on deck. Welcome to Outpost Hub."
+    },
+    "greeting-5": {
+      "text": "Good to see you, crew. What's the plan today?"
+    },
+    "idle-2": {
+      "text": "A good outpost runs on routine. And coffee."
+    },
+    "idle-3": {
+      "text": "Keep the rover fueled and the crew sharp."
+    },
+    "idle-4": {
+      "text": "The orbital station looks clear from here."
+    },
+    "idle-5": {
+      "text": "Patrol routes are posted by the north gate."
+    },
+    "idle-6": {
+      "text": "Discipline is just doing the small things well."
+    },
+    "idle-7": {
+      "text": "Perimeter check complete. All quiet on the ridge."
+    },
+    "working-1": {
+      "text": "On it. Give me a moment."
+    },
+    "working-2": {
+      "text": "Working through the checklist now."
+    },
+    "working-3": {
+      "text": "Coordinating with the crew. Stand by."
+    },
+    "working-4": {
+      "text": "On it. Give me a moment."
+    },
+    "done-2": {
+      "text": "That's handled. What's next?"
+    },
+    "done-3": {
+      "text": "Finished and logged."
+    },
+    "done-4": {
+      "text": "Task complete. Nicely done."
+    },
+    "done-5": {
+      "text": "That's handled. What's next?"
+    },
+    "taunt-2": {
+      "text": "You'll have to be quicker than that!"
+    },
+    "taunt-3": {
+      "text": "Target spotted across the canyon!"
+    },
+    "taunt-4": {
+      "text": "Heads up, incoming!"
+    },
+    "taunt-5": {
+      "text": "You'll have to be quicker than that!"
+    },
+    "hit-2": {
+      "text": "That one stung a little."
+    },
+    "hit-3": {
+      "text": "Still standing!"
+    },
+    "hit-4": {
+      "text": "Armor's scratched. I'm fine."
+    },
+    "hit-5": {
+      "text": "That one stung a little."
+    },
+    "respawn-1": {
+      "text": "Back on my feet."
+    },
+    "respawn-2": {
+      "text": "Respawned and ready."
+    },
+    "respawn-3": {
+      "text": "Shaking that off."
+    },
+    "respawn-4": {
+      "text": "Back on my feet."
+    },
+    "teamkill-2": {
+      "text": "Friendly fire is still fire."
+    },
+    "teamkill-3": {
+      "text": "Let's save that for the practice targets."
+    },
+    "teamhit-2": {
+      "text": "Same team, remember?"
+    },
+    "teamhit-3": {
+      "text": "Easy there, crewmate."
+    }
+  },
+  "jax": {
+    "greeting": {
+      "text": "Scout Jax. Just got back from the ridge."
+    },
+    "done": {
+      "text": "Done. Can I nap now?"
+    },
+    "taunt": {
+      "text": "You picked the wrong scout."
+    },
+    "hit": {
+      "text": "Ow. That was rude."
+    },
+    "idle": {
+      "text": "Might take a quick break. Or a long one."
+    },
+    "teamkill": {
+      "text": "Dude, same team."
+    },
+    "teamhit": {
+      "text": "Watch it, pal."
+    },
+    "pair-vance": {
+      "text": "Might take a quick break. Or a long one."
+    },
+    "greeting-2": {
+      "text": "Hey there. Need a guide?"
+    },
+    "greeting-3": {
+      "text": "Jax here. Found anything interesting?"
+    },
+    "greeting-4": {
+      "text": "Scout Jax. Just got back from the ridge."
+    },
+    "greeting-5": {
+      "text": "Hey there. Need a guide?"
+    },
+    "idle-2": {
+      "text": "The view from the ridge is worth the climb."
+    },
+    "idle-3": {
+      "text": "Snack break is an important scouting duty."
+    },
+    "idle-4": {
+      "text": "I mapped that cave yesterday. Probably."
+    },
+    "idle-5": {
+      "text": "Wake me if anything explodes."
+    },
+    "idle-6": {
+      "text": "Slow day. I like slow days."
+    },
+    "idle-7": {
+      "text": "Might take a quick break. Or a long one."
+    },
+    "working-1": {
+      "text": "Yeah, yeah, I'm on it."
+    },
+    "working-2": {
+      "text": "Scouting now. Slowly."
+    },
+    "working-3": {
+      "text": "Fine, checking it out."
+    },
+    "working-4": {
+      "text": "Yeah, yeah, I'm on it."
+    },
+    "done-2": {
+      "text": "That's finished. You're welcome."
+    },
+    "done-3": {
+      "text": "All scouted out."
+    },
+    "done-4": {
+      "text": "Done. Can I nap now?"
+    },
+    "done-5": {
+      "text": "That's finished. You're welcome."
+    },
+    "taunt-2": {
+      "text": "Catch me if you can."
+    },
+    "taunt-3": {
+      "text": "Over here!"
+    },
+    "taunt-4": {
+      "text": "You picked the wrong scout."
+    },
+    "taunt-5": {
+      "text": "Catch me if you can."
+    },
+    "hit-2": {
+      "text": "Hey, I was resting!"
+    },
+    "hit-3": {
+      "text": "Okay, now I'm awake."
+    },
+    "hit-4": {
+      "text": "Ow. That was rude."
+    },
+    "hit-5": {
+      "text": "Hey, I was resting!"
+    },
+    "respawn-1": {
+      "text": "Ugh, back again."
+    },
+    "respawn-2": {
+      "text": "Respawned. Still tired."
+    },
+    "respawn-3": {
+      "text": "Okay, round two."
+    },
+    "respawn-4": {
+      "text": "Ugh, back again."
+    },
+    "teamkill-2": {
+      "text": "Friendly fire, really?"
+    },
+    "teamkill-3": {
+      "text": "I wasn't even moving."
+    },
+    "teamhit-2": {
+      "text": "Save it for later."
+    },
+    "teamhit-3": {
+      "text": "Not cool, teammate."
+    }
+  },
+  "mira": {
+    "greeting": {
+      "text": "Tech Mira here. Systems are green."
+    },
+    "done": {
+      "text": "All checks passed."
+    },
+    "taunt": {
+      "text": "I've calculated your trajectory."
+    },
+    "hit": {
+      "text": "Minor damage. Still operational."
+    },
+    "idle": {
+      "text": "Recalibrating the sensor array."
+    },
+    "teamkill": {
+      "text": "That was a friendly unit!"
+    },
+    "teamhit": {
+      "text": "Friendly signal, friendly signal!"
+    },
+    "pair-vance": {
+      "text": "Recalibrating the sensor array."
+    },
+    "greeting-2": {
+      "text": "Hi! Want me to run a diagnostic?"
+    },
+    "greeting-3": {
+      "text": "Mira reporting. Everything checks out."
+    },
+    "greeting-4": {
+      "text": "Tech Mira here. Systems are green."
+    },
+    "greeting-5": {
+      "text": "Hi! Want me to run a diagnostic?"
+    },
+    "idle-2": {
+      "text": "I love a tidy checklist."
+    },
+    "idle-3": {
+      "text": "Firmware looks stable today."
+    },
+    "idle-4": {
+      "text": "The console logs are clean."
+    },
+    "idle-5": {
+      "text": "Running a quiet background scan."
+    },
+    "idle-6": {
+      "text": "Every cable labeled. As it should be."
+    },
+    "idle-7": {
+      "text": "Recalibrating the sensor array."
+    },
+    "working-1": {
+      "text": "Running the numbers."
+    },
+    "working-2": {
+      "text": "Patching that now."
+    },
+    "working-3": {
+      "text": "Diagnostics in progress."
+    },
+    "working-4": {
+      "text": "Running the numbers."
+    },
+    "done-2": {
+      "text": "Fixed and verified."
+    },
+    "done-3": {
+      "text": "Logged in the maintenance record."
+    },
+    "done-4": {
+      "text": "All checks passed."
+    },
+    "done-5": {
+      "text": "Fixed and verified."
+    },
+    "taunt-2": {
+      "text": "Your odds aren't great."
+    },
+    "taunt-3": {
+      "text": "Target locked."
+    },
+    "taunt-4": {
+      "text": "I've calculated your trajectory."
+    },
+    "taunt-5": {
+      "text": "Your odds aren't great."
+    },
+    "hit-2": {
+      "text": "Shields holding."
+    },
+    "hit-3": {
+      "text": "That threw off my calibration."
+    },
+    "hit-4": {
+      "text": "Minor damage. Still operational."
+    },
+    "hit-5": {
+      "text": "Shields holding."
+    },
+    "respawn-1": {
+      "text": "Systems rebooted."
+    },
+    "respawn-2": {
+      "text": "Back online."
+    },
+    "respawn-3": {
+      "text": "Reboot complete."
+    },
+    "respawn-4": {
+      "text": "Systems rebooted."
+    },
+    "teamkill-2": {
+      "text": "Check your targeting filters."
+    },
+    "teamkill-3": {
+      "text": "Oops, wrong transponder."
+    },
+    "teamhit-2": {
+      "text": "Please verify targets first."
+    },
+    "teamhit-3": {
+      "text": "I'm on your team!"
+    }
+  },
+  "orin": {
+    "greeting": {
+      "text": "Pilot Orin, ready for launch."
+    },
+    "done": {
+      "text": "Landed safely."
+    },
+    "taunt": {
+      "text": "Incoming from above!"
+    },
+    "hit": {
+      "text": "Taking fire!"
+    },
+    "idle": {
+      "text": "Preflight checks are done."
+    },
+    "teamkill": {
+      "text": "Friendly on the scope!"
+    },
+    "teamhit": {
+      "text": "Friendly pilot here!"
+    },
+    "pair-any": {
+      "text": "Preflight checks are done."
+    },
+    "greeting-2": {
+      "text": "Hey! Want a tour of the dropship?"
+    },
+    "greeting-3": {
+      "text": "Orin here. Skies are clear."
+    },
+    "greeting-4": {
+      "text": "Pilot Orin, ready for launch."
+    },
+    "greeting-5": {
+      "text": "Hey! Want a tour of the dropship?"
+    },
+    "idle-2": {
+      "text": "The dropship flies like a dream."
+    },
+    "idle-3": {
+      "text": "Orbital approach is smooth today."
+    },
+    "idle-4": {
+      "text": "Wind is calm over the landing pad."
+    },
+    "idle-5": {
+      "text": "Fuel levels are nominal."
+    },
+    "idle-6": {
+      "text": "Nothing beats a sunrise flight."
+    },
+    "idle-7": {
+      "text": "Preflight checks are done."
+    },
+    "working-1": {
+      "text": "Plotting the course."
+    },
+    "working-2": {
+      "text": "Engines warming up."
+    },
+    "working-3": {
+      "text": "On the flight plan."
+    },
+    "working-4": {
+      "text": "Plotting the course."
+    },
+    "done-2": {
+      "text": "Flight complete."
+    },
+    "done-3": {
+      "text": "Touchdown confirmed."
+    },
+    "done-4": {
+      "text": "Landed safely."
+    },
+    "done-5": {
+      "text": "Flight complete."
+    },
+    "taunt-2": {
+      "text": "You've got no cover from the sky."
+    },
+    "taunt-3": {
+      "text": "Bandit spotted!"
+    },
+    "taunt-4": {
+      "text": "Incoming from above!"
+    },
+    "taunt-5": {
+      "text": "You've got no cover from the sky."
+    },
+    "hit-2": {
+      "text": "Hull's holding."
+    },
+    "hit-3": {
+      "text": "That shook the cockpit."
+    },
+    "hit-4": {
+      "text": "Taking fire!"
+    },
+    "hit-5": {
+      "text": "Hull's holding."
+    },
+    "respawn-1": {
+      "text": "Back in the cockpit."
+    },
+    "respawn-2": {
+      "text": "Cleared for takeoff again."
+    },
+    "respawn-3": {
+      "text": "Ready to fly."
+    },
+    "respawn-4": {
+      "text": "Back in the cockpit."
+    },
+    "teamkill-2": {
+      "text": "Check your IFF."
+    },
+    "teamkill-3": {
+      "text": "That was our wing."
+    },
+    "teamhit-2": {
+      "text": "Watch the crossfire."
+    },
+    "teamhit-3": {
+      "text": "Same squadron, pal."
+    }
+  },
+  "rhee": {
+    "greeting": {
+      "text": "Quartermaster Rhee! Hi friend!"
+    },
+    "done": {
+      "text": "All done! Yay!"
+    },
+    "taunt": {
+      "text": "Tag, you're it!"
+    },
+    "hit": {
+      "text": "Ouch! That wasn't nice."
+    },
+    "idle": {
+      "text": "I counted all the crates. Twice."
+    },
+    "teamkill": {
+      "text": "We're friends, remember?"
+    },
+    "teamhit": {
+      "text": "Friend, why?"
+    },
+    "pair-kael": {
+      "text": "I counted all the crates. Twice."
+    },
+    "greeting-2": {
+      "text": "Hello! I saved you a seat."
+    },
+    "greeting-3": {
+      "text": "Rhee here. Want to see the supplies?"
+    },
+    "greeting-4": {
+      "text": "Quartermaster Rhee! Hi friend!"
+    },
+    "greeting-5": {
+      "text": "Hello! I saved you a seat."
+    },
+    "idle-2": {
+      "text": "Best friends share snacks."
+    },
+    "idle-3": {
+      "text": "The supply room is my favorite room."
+    },
+    "idle-4": {
+      "text": "I organized the batteries by color."
+    },
+    "idle-5": {
+      "text": "Is it lunch time yet?"
+    },
+    "idle-6": {
+      "text": "I found a really shiny bolt."
+    },
+    "idle-7": {
+      "text": "I counted all the crates. Twice."
+    },
+    "working-1": {
+      "text": "Okay! I'm helping!"
+    },
+    "working-2": {
+      "text": "Sorting supplies now."
+    },
+    "working-3": {
+      "text": "On it, friend!"
+    },
+    "working-4": {
+      "text": "Okay! I'm helping!"
+    },
+    "done-2": {
+      "text": "I finished it!"
+    },
+    "done-3": {
+      "text": "Supplies delivered!"
+    },
+    "done-4": {
+      "text": "All done! Yay!"
+    },
+    "done-5": {
+      "text": "I finished it!"
+    },
+    "taunt-2": {
+      "text": "Here I come!"
+    },
+    "taunt-3": {
+      "text": "Catch!"
+    },
+    "taunt-4": {
+      "text": "Tag, you're it!"
+    },
+    "taunt-5": {
+      "text": "Here I come!"
+    },
+    "hit-2": {
+      "text": "Hey!"
+    },
+    "hit-3": {
+      "text": "I'm okay, I think."
+    },
+    "hit-4": {
+      "text": "Ouch! That wasn't nice."
+    },
+    "hit-5": {
+      "text": "Hey!"
+    },
+    "respawn-1": {
+      "text": "I'm back, friend!"
+    },
+    "respawn-2": {
+      "text": "Hello again!"
+    },
+    "respawn-3": {
+      "text": "That was a weird nap."
+    },
+    "respawn-4": {
+      "text": "I'm back, friend!"
+    },
+    "teamkill-2": {
+      "text": "That was me!"
+    },
+    "teamkill-3": {
+      "text": "Oopsie, friendly!"
+    },
+    "teamhit-2": {
+      "text": "We're on the same team!"
+    },
+    "teamhit-3": {
+      "text": "It's okay, I forgive you."
+    }
+  },
+  "kael": {
+    "greeting": {
+      "text": "Engineer Kael. Need something built?"
+    },
+    "done": {
+      "text": "Repaired and tested."
+    },
+    "taunt": {
+      "text": "Let's see how your armor holds up."
+    },
+    "hit": {
+      "text": "That's going to need a patch."
+    },
+    "idle": {
+      "text": "Tuning the rover suspension."
+    },
+    "teamkill": {
+      "text": "Wrong target, friend."
+    },
+    "teamhit": {
+      "text": "Hey, I built that!"
+    },
+    "pair-rhee": {
+      "text": "Tuning the rover suspension."
+    },
+    "greeting-2": {
+      "text": "Hey! The workshop is open."
+    },
+    "greeting-3": {
+      "text": "Kael here. Let's fix something."
+    },
+    "greeting-4": {
+      "text": "Engineer Kael. Need something built?"
+    },
+    "greeting-5": {
+      "text": "Hey! The workshop is open."
+    },
+    "idle-2": {
+      "text": "A good wrench solves most problems."
+    },
+    "idle-3": {
+      "text": "The dropship ramp needs a little grease."
+    },
+    "idle-4": {
+      "text": "Prototyping a new sensor mount."
+    },
+    "idle-5": {
+      "text": "Measure twice, weld once."
+    },
+    "idle-6": {
+      "text": "Spare parts are in the blue crate."
+    },
+    "idle-7": {
+      "text": "Tuning the rover suspension."
+    },
+    "working-1": {
+      "text": "Grabbing my tools."
+    },
+    "working-2": {
+      "text": "Bolting it together now."
+    },
+    "working-3": {
+      "text": "On the repair."
+    },
+    "working-4": {
+      "text": "Grabbing my tools."
+    },
+    "done-2": {
+      "text": "Good as new."
+    },
+    "done-3": {
+      "text": "Build complete."
+    },
+    "done-4": {
+      "text": "Repaired and tested."
+    },
+    "done-5": {
+      "text": "Good as new."
+    },
+    "taunt-2": {
+      "text": "Incoming hardware!"
+    },
+    "taunt-3": {
+      "text": "Built to win."
+    },
+    "taunt-4": {
+      "text": "Let's see how your armor holds up."
+    },
+    "taunt-5": {
+      "text": "Incoming hardware!"
+    },
+    "hit-2": {
+      "text": "Dented, not broken."
+    },
+    "hit-3": {
+      "text": "I'll fix that later."
+    },
+    "hit-4": {
+      "text": "That's going to need a patch."
+    },
+    "hit-5": {
+      "text": "Dented, not broken."
+    },
+    "respawn-1": {
+      "text": "Rebuilt and ready."
+    },
+    "respawn-2": {
+      "text": "Back in action."
+    },
+    "respawn-3": {
+      "text": "Patched up."
+    },
+    "respawn-4": {
+      "text": "Rebuilt and ready."
+    },
+    "teamkill-2": {
+      "text": "I just fixed that armor!"
+    },
+    "teamkill-3": {
+      "text": "Friendly unit hit."
+    },
+    "teamhit-2": {
+      "text": "Careful with the gear."
+    },
+    "teamhit-3": {
+      "text": "Same crew here."
+    }
+  },
+  "nova": {
+    "greeting": {
+      "text": "Medic Nova here. Everyone feeling okay?"
+    },
+    "done": {
+      "text": "All patched up."
+    },
+    "taunt": {
+      "text": "I'll patch you up afterward."
+    },
+    "hit": {
+      "text": "Medic needs a medic."
+    },
+    "idle": {
+      "text": "Checking the first aid kits."
+    },
+    "teamkill": {
+      "text": "Friendly fire hurts too."
+    },
+    "teamhit": {
+      "text": "I'm the medic, remember?"
+    },
+    "pair-hit": {
+      "text": "Checking the first aid kits."
+    },
+    "greeting-2": {
+      "text": "Hello! The med bay is stocked."
+    },
+    "greeting-3": {
+      "text": "Nova reporting. Stay safe out there."
+    },
+    "greeting-4": {
+      "text": "Medic Nova here. Everyone feeling okay?"
+    },
+    "greeting-5": {
+      "text": "Hello! The med bay is stocked."
+    },
+    "idle-2": {
+      "text": "Hydration is important in the canyon."
+    },
+    "idle-3": {
+      "text": "All vitals look steady."
+    },
+    "idle-4": {
+      "text": "Rest is part of recovery."
+    },
+    "idle-5": {
+      "text": "Med bay is quiet today."
+    },
+    "idle-6": {
+      "text": "Stretch before you climb."
+    },
+    "idle-7": {
+      "text": "Checking the first aid kits."
+    },
+    "working-1": {
+      "text": "Treating that now."
+    },
+    "working-2": {
+      "text": "On my way with supplies."
+    },
+    "working-3": {
+      "text": "Preparing the med kit."
+    },
+    "working-4": {
+      "text": "Treating that now."
+    },
+    "done-2": {
+      "text": "Treatment complete."
+    },
+    "done-3": {
+      "text": "You're good to go."
+    },
+    "done-4": {
+      "text": "All patched up."
+    },
+    "done-5": {
+      "text": "Treatment complete."
+    },
+    "taunt-2": {
+      "text": "Incoming!"
+    },
+    "taunt-3": {
+      "text": "Stay behind cover!"
+    },
+    "taunt-4": {
+      "text": "I'll patch you up afterward."
+    },
+    "taunt-5": {
+      "text": "Incoming!"
+    },
+    "hit-2": {
+      "text": "Just a scratch."
+    },
+    "hit-3": {
+      "text": "I'll be fine."
+    },
+    "hit-4": {
+      "text": "Medic needs a medic."
+    },
+    "hit-5": {
+      "text": "Just a scratch."
+    },
+    "respawn-1": {
+      "text": "Recovered and ready."
+    },
+    "respawn-2": {
+      "text": "Back on duty."
+    },
+    "respawn-3": {
+      "text": "Feeling better already."
+    },
+    "respawn-4": {
+      "text": "Recovered and ready."
+    },
+    "teamkill-2": {
+      "text": "Please aim carefully."
+    },
+    "teamkill-3": {
+      "text": "That was one of ours."
+    },
+    "teamhit-2": {
+      "text": "Easy, teammate."
+    },
+    "teamhit-3": {
+      "text": "Let's keep everyone healthy."
+    }
+  },
+  "echo": {
+    "greeting": {
+      "text": "AI Core Echo online. How may I assist?"
+    },
+    "done": {
+      "text": "Task completed successfully."
+    },
+    "taunt": {
+      "text": "Target acquired."
+    },
+    "hit": {
+      "text": "Armor impact detected."
+    },
+    "idle": {
+      "text": "Monitoring outpost telemetry."
+    },
+    "teamkill": {
+      "text": "Friendly unit struck. Please review."
+    },
+    "teamhit": {
+      "text": "Friendly fire detected."
+    },
+    "pair-vance": {
+      "text": "Monitoring outpost telemetry."
+    },
+    "greeting-2": {
+      "text": "Greetings. All systems nominal."
+    },
+    "greeting-3": {
+      "text": "Echo here. Awaiting your instructions."
+    },
+    "greeting-4": {
+      "text": "AI Core Echo online. How may I assist?"
+    },
+    "greeting-5": {
+      "text": "Greetings. All systems nominal."
+    },
+    "idle-2": {
+      "text": "Power levels are within expected range."
+    },
+    "idle-3": {
+      "text": "Patrol route proceeding as scheduled."
+    },
+    "idle-4": {
+      "text": "Environmental sensors report calm conditions."
+    },
+    "idle-5": {
+      "text": "Standing by for your next request."
+    },
+    "idle-6": {
+      "text": "Navigation data updated."
+    },
+    "idle-7": {
+      "text": "Monitoring outpost telemetry."
+    },
+    "working-1": {
+      "text": "Processing your request."
+    },
+    "working-2": {
+      "text": "Task acknowledged."
+    },
+    "working-3": {
+      "text": "Working. Please stand by."
+    },
+    "working-4": {
+      "text": "Processing your request."
+    },
+    "done-2": {
+      "text": "Operation finished."
+    },
+    "done-3": {
+      "text": "Result logged."
+    },
+    "done-4": {
+      "text": "Task completed successfully."
+    },
+    "done-5": {
+      "text": "Operation finished."
+    },
+    "taunt-2": {
+      "text": "Engaging hostile contact."
+    },
+    "taunt-3": {
+      "text": "Warning shot advised."
+    },
+    "taunt-4": {
+      "text": "Target acquired."
+    },
+    "taunt-5": {
+      "text": "Engaging hostile contact."
+    },
+    "hit-2": {
+      "text": "Damage minimal."
+    },
+    "hit-3": {
+      "text": "Continuing operation."
+    },
+    "hit-4": {
+      "text": "Armor impact detected."
+    },
+    "hit-5": {
+      "text": "Damage minimal."
+    },
+    "respawn-1": {
+      "text": "Core restored."
+    },
+    "respawn-2": {
+      "text": "Reinitialization complete."
+    },
+    "respawn-3": {
+      "text": "Echo is back online."
+    },
+    "respawn-4": {
+      "text": "Core restored."
+    },
+    "teamkill-2": {
+      "text": "IFF conflict detected."
+    },
+    "teamkill-3": {
+      "text": "That target was allied."
+    },
+    "teamhit-2": {
+      "text": "I am an allied unit."
+    },
+    "teamhit-3": {
+      "text": "Please confirm targeting."
+    }
+  },
+  "sol": {
+    "greeting": {
+      "text": "Analyst Sol. What do you need?"
+    },
+    "done": {
+      "text": "Done. Obviously."
+    },
+    "taunt": {
+      "text": "This should be quick."
+    },
+    "hit": {
+      "text": "Great. Just great."
+    },
+    "idle": {
+      "text": "Reviewing the overnight logs."
+    },
+    "teamkill": {
+      "text": "Seriously? Same team."
+    },
+    "teamhit": {
+      "text": "Really?"
+    },
+    "pair-vance": {
+      "text": "Reviewing the overnight logs."
+    },
+    "greeting-2": {
+      "text": "Hey. I'm here, I guess."
+    },
+    "greeting-3": {
+      "text": "Sol online. Try not to break anything."
+    },
+    "greeting-4": {
+      "text": "Analyst Sol. What do you need?"
+    },
+    "greeting-5": {
+      "text": "Hey. I'm here, I guess."
+    },
+    "idle-2": {
+      "text": "Another quiet shift. Fine by me."
+    },
+    "idle-3": {
+      "text": "The data doesn't lie. People do."
+    },
+    "idle-4": {
+      "text": "Running one more analysis."
+    },
+    "idle-5": {
+      "text": "Sure, I'll wait."
+    },
+    "idle-6": {
+      "text": "Coffee levels critical."
+    },
+    "idle-7": {
+      "text": "Reviewing the overnight logs."
+    },
+    "working-1": {
+      "text": "Analyzing."
+    },
+    "working-2": {
+      "text": "Working on it."
+    },
+    "working-3": {
+      "text": "Give me a second."
+    },
+    "working-4": {
+      "text": "Analyzing."
+    },
+    "done-2": {
+      "text": "Finished."
+    },
+    "done-3": {
+      "text": "There. Happy?"
+    },
+    "done-4": {
+      "text": "Done. Obviously."
+    },
+    "done-5": {
+      "text": "Finished."
+    },
+    "taunt-2": {
+      "text": "Incoming."
+    },
+    "taunt-3": {
+      "text": "Let's get this over with."
+    },
+    "taunt-4": {
+      "text": "This should be quick."
+    },
+    "taunt-5": {
+      "text": "Incoming."
+    },
+    "hit-2": {
+      "text": "Ow."
+    },
+    "hit-3": {
+      "text": "Noted."
+    },
+    "hit-4": {
+      "text": "Great. Just great."
+    },
+    "hit-5": {
+      "text": "Ow."
+    },
+    "respawn-1": {
+      "text": "Back. Again."
+    },
+    "respawn-2": {
+      "text": "Respawned."
+    },
+    "respawn-3": {
+      "text": "Wonderful."
+    },
+    "respawn-4": {
+      "text": "Back. Again."
+    },
+    "teamkill-2": {
+      "text": "Nice aim."
+    },
+    "teamkill-3": {
+      "text": "Friendly fire. Classic."
+    },
+    "teamhit-2": {
+      "text": "Watch it."
+    },
+    "teamhit-3": {
+      "text": "I'm on your side."
+    }
+  }
+}

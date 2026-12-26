@@ -1,0 +1,14 @@
+node_modules
+.next
+.env*
+!.env.example
+*.tsbuildinfo
+.vercel
+.data
+*.db
+*.db-wal
+*.db-shm
+data/videos/
+data/videos/*.syncpart
+NOTES.md.bak-*
+data/
