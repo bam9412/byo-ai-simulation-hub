@@ -72,7 +72,7 @@ You can also set a server-wide default with `BYO_AI_PROVIDER`, `BYO_AI_MODEL`, `
 
 ## Voice clips
 
-This release ships without pre-rendered audio, so speech uses Web Speech. To add local clips later, render original lines with Kokoro (or another TTS) into `public/voices/<crew-slug>/<line-id>.mp3`, matching the ids in `lib/voice-catalog.json`. The hub picks clips up automatically.
+This release includes pre-rendered clips for the crew under `public/voices/<crew-slug>/`. If a clip is missing, the line is spoken with Web Speech instead. To add local clips later, render original lines with Kokoro (or another TTS) into `public/voices/<crew-slug>/<line-id>.mp3`, matching the ids in `lib/voice-catalog.json`. The hub picks clips up automatically.
 
 ## Development
 
