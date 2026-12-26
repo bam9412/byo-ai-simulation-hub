@@ -10,8 +10,8 @@ This guide gets the hub running on your own computer and shows what you can do w
 ## 1. Install and run
 
 ```bash
-git clone <your-repo-url> byo-ai-hub
-cd byo-ai-hub
+git clone https://github.com/bam9412/byo-ai-simulation-hub.git
+cd byo-ai-simulation-hub
 ./start.sh
 ```
 
