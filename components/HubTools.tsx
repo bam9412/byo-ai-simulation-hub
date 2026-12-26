@@ -6,10 +6,11 @@ import { voiceCaptionText, pickVoiceLine } from "../lib/voiceBank";
 import { clipExists, speakText } from "../lib/speech";
 import { BYO_PROVIDERS } from "../lib/byoAi";
 import { readByoConfig, saveByoConfig, type ByoClientConfig } from "../lib/byoClient";
+import BugReportForm from "./BugReportForm";
 
 type Task = { id: string; text: string; done: boolean };
 type Link = { id: string; title: string; url: string };
-type Tab = "notes" | "tasks" | "timer" | "links" | "crew" | "ai";
+type Tab = "notes" | "tasks" | "timer" | "links" | "crew" | "ai" | "bug";
 
 const K = { notes: "outposthub:tools:notes", tasks: "outposthub:tools:tasks", links: "outposthub:tools:links" };
 
@@ -19,7 +20,7 @@ function load<T>(key: string, fallback: T): T {
 function save(key: string, value: unknown) { try { localStorage.setItem(key, JSON.stringify(value)); } catch {} }
 const uid = () => Math.random().toString(36).slice(2, 10);
 
-const TABS: [Tab, string][] = [["notes", "Notes"], ["tasks", "Checklist"], ["timer", "Timer"], ["links", "Links"], ["crew", "Crew"], ["ai", "AI"]];
+const TABS: [Tab, string][] = [["notes", "Notes"], ["tasks", "Checklist"], ["timer", "Timer"], ["links", "Links"], ["crew", "Crew"], ["ai", "AI"], ["bug", "Bug Report"]];
 
 const panel: React.CSSProperties = { position: "fixed", top: 0, right: 0, bottom: 0, width: "min(380px, 100vw)", zIndex: 60, background: "rgba(16,20,26,0.96)", color: "#eef2f6", borderLeft: "1px solid rgba(255,255,255,0.14)", boxShadow: "-8px 0 30px rgba(0,0,0,0.45)", display: "flex", flexDirection: "column", fontFamily: "system-ui, sans-serif" };
 const btn: React.CSSProperties = { font: "inherit", fontSize: 13, fontWeight: 600, borderRadius: 8, border: "1px solid rgba(255,255,255,0.18)", background: "rgba(255,255,255,0.08)", color: "#eef2f6", padding: "6px 10px", cursor: "pointer", minHeight: 36 };
@@ -217,6 +218,7 @@ export default function HubTools() {
                 <p style={{ fontSize: 12, opacity: 0.7, margin: 0 }}>Settings stay in this browser only. Keys are sent to this hub's own server with each chat request so it can call your chosen provider, and are never stored on the server.</p>
               </form>
             )}
+            {tab === "bug" && <BugReportForm />}
           </div>
         </aside>
       )}
