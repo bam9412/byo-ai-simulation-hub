@@ -1,4 +1,6 @@
-# BYO-AI Hub
+# BYO AI Simulation Hub
+
+`byo-ai-simulation-hub`
 
 A self-hosted 3D hub you can explore with or without an AI model. Walk a desert canyon outpost and an orbital station, drive the rover, meet an original crew of nine, and use built-in Hub Tools. It works fully offline out of the box. Connect your own AI later if you want live chat.
 
@@ -22,6 +24,11 @@ A self-hosted 3D hub you can explore with or without an AI model. Walk a desert 
 ## Quick start
 
 Requirements: Node.js 22 or newer (Node 24 recommended).
+
+```bash
+git clone https://github.com/bam9412/byo-ai-simulation-hub.git
+cd byo-ai-simulation-hub
+```
 
 ```bash
 ./start.sh
@@ -89,4 +96,8 @@ npm run build
 
 ## License
 
-MIT. See [LICENSE](LICENSE). Canyon textures are CC0 from Poly Haven; see `public/canyon-assets/ATTRIBUTION.txt`.
+MIT. See [LICENSE](LICENSE). The MIT license covers the source code and documentation, not the bundled third-party 3D animations (e.g. Mixamo-derived clips), which will be replaced with CC0 animations in a future pass. Canyon textures are CC0 from Poly Haven; see `public/canyon-assets/ATTRIBUTION.txt`.
+
+## Support
+
+If you find this useful, you can support development on [Ko-fi](https://ko-fi.com/bam9412) or [GitHub Sponsors](https://github.com/sponsors/bam9412).

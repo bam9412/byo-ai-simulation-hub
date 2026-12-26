@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 BYO-AI Hub contributors
+Copyright (c) 2026 bam9412
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,5 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+Note: The MIT license covers the source code and documentation, and does not grant redistribution rights to bundled third-party 3D animations (e.g. Mixamo-derived clips), which will be replaced with CC0 animations in a future pass.
