@@ -4,6 +4,18 @@
 
 A self-hosted 3D hub you can explore with or without an AI model. Walk a desert canyon outpost and an orbital station, drive the rover, meet an original crew of nine, and use built-in Hub Tools. It works fully offline out of the box. Connect your own AI later if you want live chat.
 
+## Live Demo
+
+<p align="center">
+  <a href="https://github.com/bam9412/byo-ai-simulation-hub/releases/download/demo-media/byo-ai-hub-demo-16x9.mp4">
+    <img src="docs/media/demo-preview.gif" alt="Animated preview of the BYO AI Simulation Hub: the 3D Canyon, the Orbital Station theme, the 2D Classic outpost, crew chat, and bring-your-own AI setup" width="100%">
+  </a>
+</p>
+
+<p align="center"><a href="https://github.com/bam9412/byo-ai-simulation-hub/releases/download/demo-media/byo-ai-hub-demo-16x9.mp4"><strong>&#9654; Watch the full 60fps demo with music</strong></a></p>
+
+The preview above shows the 3D Canyon, a peek at the Orbital Station theme, the 2D Classic outpost, chatting with the crew, and the bring-your-own AI setup. Click it to open the full 60fps video with music.
+
 ## Try It Live (Phone or Desktop — No Computer Needed)
 
 **Live demo: https://byo-ai-simulation-hub.vercel.app**
