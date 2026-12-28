@@ -149,6 +149,13 @@ npm test
 npm run build
 ```
 
+## Troubleshooting / FAQ
+
+- **Port already in use:** another program is using the hub's port. Start it on a different one with `PORT=8080 ./start.sh`, or `npm start -- -p 8080`. With Docker, put `PORT=8080` in `.env` and run `docker compose up -d`. If you installed the background service, re-run `./install-service.sh --port 8080`.
+- **Node version too old:** the hub needs Node.js 22 or newer (Node 24 recommended). Check with `node -v`, and if it is older, install a current version from https://nodejs.org (or with nvm: `nvm install 24`). `./start.sh` stops with a message when Node is too old.
+- **Where do I enter my AI key?** Open **Hub Tools**, then the **AI** tab, turn on **Enable live AI chat**, pick a provider, and paste your key. It is stored only in that browser, not on the server, and the hub works fully offline without any key.
+- **How do I run it in the background?** On Linux with systemd, run `./install-service.sh`. It builds if needed, installs a background service (`byo-ai-hub-app.service`) that starts on boot and keeps running after logout, and prints how to check, stop, or remove it. With Docker, `docker compose up -d --build` runs it in the background instead.
+
 ## Documentation
 
 - [Beginner tutorial](docs/TUTORIAL.md)
