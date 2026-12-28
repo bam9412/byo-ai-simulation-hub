@@ -160,6 +160,10 @@ npm run build
 
 - [Beginner tutorial](docs/TUTORIAL.md)
 
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for what changed. To be notified of updates, open the repository on GitHub, click **Watch**, then **Custom**, and check **Releases**.
+
 ## License
 
 MIT. See [LICENSE](LICENSE). The MIT license covers the source code and documentation, not the bundled third-party 3D animations (e.g. Mixamo-derived clips), which will be replaced with CC0 animations in a future pass. Canyon textures are CC0 from Poly Haven; see `public/canyon-assets/ATTRIBUTION.txt`.
