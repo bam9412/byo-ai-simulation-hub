@@ -4,7 +4,7 @@ All notable changes to BYO AI Simulation Hub are recorded here. The format follo
 
 To be notified of new updates, open the repository on GitHub and click **Watch**, then **Custom** (or **All Activity**), and make sure **Releases** is checked.
 
-## [2026-12-27]
+## [v1.0.0] - 2026-12-27
 
 ### Added
 
