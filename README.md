@@ -46,6 +46,19 @@ The live demo runs on Vercel's free hosting, so saved server-side board data is 
 - **Voice.** Pre-rendered clips play when present under `public/voices/`. Otherwise lines are spoken with the browser's Web Speech voice, and captions always show.
 - **The crew.** Commander Vance, Tech Mira, Scout Jax, Engineer Kael, Medic Nova, Pilot Orin, Quartermaster Rhee, AI Core Echo, and Analyst Sol.
 
+## Three ways to set up
+
+- **One command:** `./start.sh` installs, builds, and starts the hub (see [Quick start](#quick-start)). With Docker, `docker compose up -d --build` does the same in a container.
+- **Manual:** the step-by-step npm commands under [Quick start](#quick-start), or the [beginner tutorial](docs/TUTORIAL.md).
+- **With an AI assistant:** paste [SETUP-FOR-AI.md](SETUP-FOR-AI.md) into ChatGPT, Claude, Gemini, Grok, or another assistant, and it walks you through setup on your machine.
+
+## Updating
+
+- **Node / `start.sh`:** run `./update.sh`. It backs up the local database and videos to `data/backups/`, pulls the latest code, reinstalls, rebuilds, and restarts the hub if a systemd service or Docker container runs it from this folder. Otherwise stop the hub (Ctrl+C) and run `./start.sh --skip-build`. It stops safely if something fails or if you have uncommitted local changes.
+- **Optional daily auto-update (off by default, Linux with systemd):** `./scripts/enable-auto-update.sh --apply` turns it on, `--status` checks it, and `--disable` turns it off.
+- **Docker:** `git pull`, then `docker compose up -d --build`. Your data stays in the `hub-data` volume.
+- **Vercel:** your deployment updates automatically when new commits reach the connected GitHub repository.
+
 ## Quick start
 
 Requirements: Node.js 22 or newer (Node 24 recommended).

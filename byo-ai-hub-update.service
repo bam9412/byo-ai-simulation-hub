@@ -1,0 +1,10 @@
+[Unit]
+Description=BYO-AI Hub: update (git pull, rebuild, restart) - optional, run by byo-ai-hub-update.timer
+# Optional. Installed only by scripts/enable-auto-update.sh --apply.
+
+[Service]
+Type=oneshot
+WorkingDirectory=@APP_DIR@
+Environment=PATH=%h/.local/node/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/usr/bin/env bash @APP_DIR@/update.sh --non-interactive
+Nice=10

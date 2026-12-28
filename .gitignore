@@ -12,3 +12,4 @@ data/videos/
 data/videos/*.syncpart
 NOTES.md.bak-*
 /data/
+.update.lock
